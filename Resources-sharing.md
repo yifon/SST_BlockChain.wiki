@@ -7,7 +7,7 @@ http://solidity.readthedocs.io/en/develop/
 * Best online web tutorials, unluckily blocked by Great Firewall:
 https://www.w3schools.com/
 
-* quorum need go lang version>1.9, try below to install:
+* quorum need go lang version>1.7, try below to install:
 $ sudo add-apt-repository ppa:gophers/archive
 $ sudo apt update
 $ sudo apt-get install golang-1.9-go
