@@ -1,10 +1,12 @@
 * A good sample of ethereum environment setup, private chain, contract creation etc:
 http://www.cnblogs.com/zl03jsj/p/6819333.html
 
-_**补充:**_ 可以参考[开源中国解析](https://my.oschina.net/u/2349981/blog/865256)来理解上述教程的部分语法。
+**补充：** 可以参考[开源中国解析](https://my.oschina.net/u/2349981/blog/865256)来理解上述教程的部分语法。
 
 * The smart contract language - Solidity introduction：
 http://solidity.readthedocs.io/en/develop/
+**补充：** "中文版文档［非官方］":http://me.tryblockchain.org/
+smart exchange "介绍以及使用":https://debris.gitbooks.io/ethchange/content/
 
 * Best online web tutorials, unluckily blocked by Great Firewall:
 https://www.w3schools.com/
