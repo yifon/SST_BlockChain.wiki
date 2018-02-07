@@ -1,4 +1,7 @@
-Project Ubin是由新加坡金融管理局（Monetary Authority of Singapore - MAS）和新加坡银行协会（The Association of Banks in Singapore - ABS）发起，联合汇丰银行、摩根大通、星展银行、德勤、埃森哲等银行和。Ubin来源于Pulau Ubin（乌敏岛），它是新加坡的一个外岛。
+Project Ubin是由新加坡金融管理局（Monetary Authority of Singapore - MAS）和新加坡银行协会（The Association of Banks in Singapore - ABS）发起，联合汇丰银行、摩根大通、星展银行、德勤、埃森哲、R3等机构组织进行的，关于分布式账本技术（Distributed Ledger Technology - DLT）在支付、证券的清算和结算领域应用的研究。分布式账本技术显示出巨大的潜力可以使得金融交易和流程更加开放透明、可靠和降低成本。该项目目的是通过实际试验使金管局和金融业界对这些技术和和技术带来的潜在好处有更好的理解。新加坡金融管理局的长远目标是发展出一套更高效易用的基于央行发行电子货币的金融系统以取代现有系统。
+
+Ubin来源于Pulau Ubin（乌敏岛），它是新加坡的一个外岛。
+
 
 项目进行了两个阶段：
 
@@ -6,7 +9,7 @@ Project Ubin是由新加坡金融管理局（Monetary Authority of Singapore - M
 
 第二阶段在2017年7月到10月进行。主要目的是研究分布式账本技术对实时大额结算（Real Time Gross Settlement）系统功能的潜在影响，特别是对流动性节约机制（Liquidity Saving Mechanism）的影响。此阶段的另一个重要目的是了解分布式账本技术如何实现实时大额结算的私密性。
 
-第一阶段
-新加坡金融管理局（MAS）
+后续
+两个基于Project Ubin的后续项目正在计划中. 第一个是由新加坡交易所主导的Singapore Exchange (SGX), focuses on making the fixed income securities trading and settlement cycle more efficient through DLT. The second project focuses on new methods to conduct cross border payments using central bank digital currency.
 
 
