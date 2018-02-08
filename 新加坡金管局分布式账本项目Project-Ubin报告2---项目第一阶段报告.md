@@ -35,7 +35,7 @@ Project Ubin沿用了R3及其成员在加拿大Project Jasper中的重要经验�
 
 Project Ubin就是想研究和证明这部分理论和设想，并且驱动各行业尝试把这些理论上的优点变成现实。
 
-3.2 第一阶段原型的
+3.2 第一阶段原型的功能和发现
 
 3.2.1 Technical workstream
 3.2.2.1 Design considerations and requirements
