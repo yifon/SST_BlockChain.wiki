@@ -133,6 +133,24 @@ Project Ubin就是想研究和证明这部分理论和设想，并且驱动各�
 *关于存款凭证赎回部分，Project Ubin项目中还探讨了其他方案，具体内容可参考资料：https://www2.deloitte.com/insights/us/en/industry/financial-services/evolution-of-blockchain-github-platform.html?id=us:2sm:3li:4di_gl:5eng:6di
 
 
+总结来说，技术小组交付出了以下产品原型：
+
+1、 建立了一个分布式账本网络，包括：
+
+2个MAS节点 - 运行以太坊客户端和MQ客户端
+
+8个银行节点 - 运行以太坊客户端、MQ客户端和通用支付网关
+
+2、 智能合约和监控工具
+
+开发出了智能合约来管理分布账本内的货币。
+
+开发出了监控工具来观测分布式账本内银行余额变动和交易情况。这些都是在MAS节点上运行的。
+
+3、 连接分布式账本网络和MEPS+
+
+分布式账本网络和MEPS+通过SWIFT虚拟器连接。实现了分布式账本内存款凭证余额和MEPS+内存款凭证监护帐户和RTGS账户间的同步。
+
 
 3.2.3 Research workstream
 3.2.4 Summary of findings
