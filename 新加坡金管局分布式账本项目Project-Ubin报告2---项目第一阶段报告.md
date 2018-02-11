@@ -111,10 +111,10 @@ Project Ubin就是想研究和证明这部分理论和设想，并且驱动各�
 2.2.2 系统架构
 
 下图是简单的系统架构图。它显示了系统不同成员间如何沟通。并且如何和现行的MEPS+系统整合起来，以实现存款凭证的抵押（产生）/兑付，并在分布式账本里引入资金。
-
-
-下面是系统流程图。我们来详细了解一下交易和资金的流向
 ![architecture diagram](https://raw.githubusercontent.com/yifon/SST_BlockChain/master/arch.JPG)
+
+下面是系统流程图。我们来详细了解一下交易和资金的流向:
+![flow chart](https://raw.githubusercontent.com/yifon/SST_BlockChain/master/flow.JPG)
 
 1. 每日的日初，MEPS+会把各银行现金账户内大于最小现金额要求的部分余额转移到RTGS账户。假设这个流程后A银行RTGS账户余额是1000元，B是500元。请再次注意：RTGS账户只在MEPS+的运行阶段可以使用。日终RTGS账户余额会转移到现金账户。
 
@@ -132,6 +132,8 @@ Project Ubin就是想研究和证明这部分理论和设想，并且驱动各�
 
 5c. 然后,MEPS+从A银行的存款凭证监护帐户把80元转移到RTGS账户。这就完成了存款凭证赎回，资产从分布式账本系统回到了现实货币系统。
 
+下图是资金在账本的变动图：
+![ledger chart](https://raw.githubusercontent.com/yifon/SST_BlockChain/master/ledger.JPG)
 
 *关于存款凭证赎回部分，Project Ubin项目中还探讨了其他方案，具体内容可参考资料：https://www2.deloitte.com/insights/us/en/industry/financial-services/evolution-of-blockchain-github-platform.html?id=us:2sm:3li:4di_gl:5eng:6di
 
