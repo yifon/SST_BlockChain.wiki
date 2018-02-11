@@ -114,7 +114,7 @@ Project Ubin就是想研究和证明这部分理论和设想，并且驱动各�
 
 
 下面是系统流程图。我们来详细了解一下交易和资金的流向
-![architecture diagram](https://raw.githubusercontent.com/yifon/SST_BlockChain/master/arc.JPG)
+![architecture diagram](https://raw.githubusercontent.com/yifon/SST_BlockChain/master/arch.JPG)
 
 1. 每日的日初，MEPS+会把各银行现金账户内大于最小现金额要求的部分余额转移到RTGS账户。假设这个流程后A银行RTGS账户余额是1000元，B是500元。请再次注意：RTGS账户只在MEPS+的运行阶段可以使用。日终RTGS账户余额会转移到现金账户。
 
