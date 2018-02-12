@@ -114,7 +114,7 @@ Project Ubin就是想研究和证明这部分理论和设想，并且驱动各�
 ![architecture diagram](https://raw.githubusercontent.com/yifon/SST_BlockChain/master/arch.JPG)
 
 下面是系统流程图。我们来详细了解一下交易和资金的流向:
-![flow chart](https://raw.githubusercontent.com/yifon/SST_BlockChain/master/flow.JPG)
+![flow chart](https://raw.githubusercontent.com/yifon/SST_BlockChain/master/pic/flow.JPG)
 
 1、 每日的日初，MEPS+会把各银行现金账户内大于最小现金额要求的部分余额转移到RTGS账户。假设这个流程后A银行RTGS账户余额是1000元，B是500元。请再次注意：RTGS账户只在MEPS+的运行阶段可以使用。日终RTGS账户余额会转移到现金账户。
 
@@ -130,7 +130,7 @@ Project Ubin就是想研究和证明这部分理论和设想，并且驱动各�
 
 4、 B银行转30元到A银行，即在分布式账本中从B银行账户转账30元存款凭证到A银行。A银行余额是80，B银行是120。这个交易是在分布式账本中进行的，无需经过MEPS+，所以是7X24小时可以进行的。
 
-5a、 如果A银行想要兑换存款凭证（即取回现金）-- 假设A银行要把所有余额80元都取回。首先，需要需要同步账本，即MEPS+把所有银行在MEPS+中的存款凭证监护帐户余额设置成和分布账本中的余额一致。
+5a、 如果A银行想要兑换存款凭证（即取回现金）-- 假设A银行要把所有余额80元都取回。首先，需要需要同步账本，即MEPS+通过转帐把所有银行在MEPS+中的存款凭证监护帐户余额设置成和分布账本中的余额一致。即从A银行存款凭证监护帐户转20元到B银行存款凭证监护帐户。
 
 5b、 接下来，MAS在分布式账本中把80元的存款凭证从A银行的账户扣除。
 
