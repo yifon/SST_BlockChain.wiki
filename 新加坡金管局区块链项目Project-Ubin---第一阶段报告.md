@@ -111,7 +111,7 @@ Project Ubin就是想研究和证明这部分理论和设想，并且驱动各�
 2.2.2 系统架构
 
 下图是简单的系统架构图。它显示了系统不同成员间如何沟通。并且如何和现行的MEPS+系统整合起来，以实现存款凭证的抵押（产生）和兑付（销毁），并在分布式账本里引入资金。
-![architecture diagram](https://raw.githubusercontent.com/yifon/SST_BlockChain/master/arch.JPG)
+![architecture diagram](https://raw.githubusercontent.com/yifon/SST_BlockChain/master/pic/arc.PNG)
 
 下面是系统流程图。我们来详细了解一下交易和资金的流向:
 ![flow chart](https://raw.githubusercontent.com/yifon/SST_BlockChain/master/pic/flow.JPG)
