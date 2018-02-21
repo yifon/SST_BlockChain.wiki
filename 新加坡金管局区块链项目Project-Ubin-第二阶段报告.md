@@ -98,7 +98,7 @@ Corda把账本按最小可见原则区分开来，而不是把数据进行全局
 - 支持匿名交易，方法是通过一个“私密身份层”对每笔交易的参与方生成一组新的公钥和证书然后交给双方来进行交易。
 
 Corda组的原型里，每个Corda节点（银行、MAS和公证人）都分别在一个Azure云里有一个实例。结构如下图所示：
-
+![](https://raw.githubusercontent.com/yifon/SST_BlockChain/master/pic/corda-arc.PNG)
 Corda设计的关键组件是：
 
 - CordDApp （Corda Distributed App - Corda分布式应用）：
